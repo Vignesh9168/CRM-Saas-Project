@@ -2,7 +2,7 @@ from django.utils.deprecation import MiddlewareMixin
 
 from .models import Company 
 from datetime import datetime
-#abbs
+
 class CurrentCompanyMiddleware(MiddlewareMixin):
     def process_request(self,request):
         request.company = None 
@@ -17,11 +17,6 @@ class CurrentCompanyMiddleware(MiddlewareMixin):
             request.company = request.user.active_company 
 
 
-
-#I have created FEATURED one branch from dev branch
-
-
-print(1+3)
 
 
 
