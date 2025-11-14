@@ -2,7 +2,7 @@ from django.utils.deprecation import MiddlewareMixin
 
 from .models import Company 
 from datetime import datetime
-
+#abbs
 class CurrentCompanyMiddleware(MiddlewareMixin):
     def process_request(self,request):
         request.company = None 
